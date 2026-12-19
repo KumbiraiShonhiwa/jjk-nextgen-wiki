@@ -24,26 +24,26 @@
     "preview:static": "node scripts/preview/build.mjs"
   },
   "dependencies": {
-    "@astrojs/svelte": "^9.0.1",
-    "@fontsource-variable/inter": "^5.3.0",
-    "@fontsource/zen-antique": "^5.3.0",
-    "@tailwindcss/vite": "^4.3.3",
+    "@astrojs/svelte": "^9.1.7",
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fontsource/zen-antique": "^5.3.2",
+    "@tailwindcss/vite": "^4.3.5",
     "animejs": "4.5.0",
-    "astro": "^7.3.5",
-    "svelte": "^5.57.1",
-    "tailwindcss": "^4.3.3",
-    "three": "0.186.1"
+    "astro": "^7.5.2",
+    "svelte": "^5.61.1",
+    "tailwindcss": "^4.3.5",
+    "three": "0.187.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.63.0",
-    "@types/three": "^0.186.0",
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.0",
+    "@types/three": "^0.187.0",
     "happy-dom": "^20.0.0",
-    "pagefind": "^1.5.2",
-    "tsx": "^4.23.15",
+    "pagefind": "^1.6.0",
+    "tsx": "^4.23.16",
     "typescript": "~6.0.3",
-    "vitest": "^5.0.3"
+    "vitest": "^5.1.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
